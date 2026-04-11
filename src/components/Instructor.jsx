@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { useLang } from '../context/LanguageContext'
 
-const DANIEL_PHOTO = 'https://salsaflow.no/wp-content/uploads/2026/03/298A8691-scaled.jpg'
+const DANIEL_PHOTO = '/298A8691-scaled.jpg'
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },

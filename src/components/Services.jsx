@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { useLang } from '../context/LanguageContext'
 
-const BG = 'https://salsaflow.no/wp-content/uploads/2026/03/298A8725-scaled.jpg'
+const BG = '/298A8725-scaled.jpg'
 
 const ICONS = {
   group: (

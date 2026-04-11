@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { useLang } from '../context/LanguageContext'
 
-const HERO_IMG = 'https://salsaflow.no/wp-content/uploads/2026/03/9b45f58e-784b-4722-8410-51371838b5fc.jpg'
+const HERO_IMG = '/9b45f58e-784b-4722-8410-51371838b5fc.jpg'
 const LOGO = '/Salsalogo-410x410.png'
 
 export default function Hero() {

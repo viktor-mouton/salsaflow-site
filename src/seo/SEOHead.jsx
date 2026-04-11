@@ -2,7 +2,7 @@ import { Helmet } from 'react-helmet-async'
 import { useLang } from '../context/LanguageContext'
 
 const BASE_URL = 'https://salsaflow.no'
-const LOGO = 'https://salsaflow.no/wp-content/uploads/2026/03/Salsalogo-339x339.png'
+const LOGO = `${BASE_URL}/Salsalogo-339x339.png`
 
 const structuredData = {
   '@context': 'https://schema.org',
@@ -14,7 +14,7 @@ const structuredData = {
       description: 'Salsa classes in Oslo for all levels — group, private and custom courses.',
       url: `${BASE_URL}/`,
       logo: LOGO,
-      image: 'https://salsaflow.no/wp-content/uploads/2026/03/9b45f58e-784b-4722-8410-51371838b5fc.jpg',
+      image: `${BASE_URL}/9b45f58e-784b-4722-8410-51371838b5fc.jpg`,
       telephone: '+4740882818',
       email: 'daniel@salsaflow.no',
       slogan: 'Dance, connection and community',
@@ -94,7 +94,7 @@ export default function SEOHead() {
       <meta property="og:url" content={`${BASE_URL}/`} />
       <meta property="og:title" content={seo.title} />
       <meta property="og:description" content={seo.description} />
-      <meta property="og:image" content="https://salsaflow.no/wp-content/uploads/2026/03/9b45f58e-784b-4722-8410-51371838b5fc.jpg" />
+      <meta property="og:image" content={`${BASE_URL}/9b45f58e-784b-4722-8410-51371838b5fc.jpg`} />
       <meta property="og:locale" content={lang === 'no' ? 'nb_NO' : 'en_US'} />
       <meta property="og:site_name" content="Salsaflow Oslo" />
 
@@ -102,7 +102,7 @@ export default function SEOHead() {
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={seo.title} />
       <meta name="twitter:description" content={seo.description} />
-      <meta name="twitter:image" content="https://salsaflow.no/wp-content/uploads/2026/03/9b45f58e-784b-4722-8410-51371838b5fc.jpg" />
+      <meta name="twitter:image" content={`${BASE_URL}/9b45f58e-784b-4722-8410-51371838b5fc.jpg`} />
 
       {/* Structured data */}
       <script type="application/ld+json">
