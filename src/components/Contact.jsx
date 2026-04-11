@@ -82,15 +82,19 @@ export default function Contact() {
               </div>
             </div>
 
-            {/* Map link */}
-            <a
-              href="https://maps.google.com/?q=Ebbells+gate+1,+Oslo"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-salsa-red hover:text-salsa-red-dark underline underline-offset-4 transition-colors mt-2"
-            >
-              {c.maps_label}
-            </a>
+            {/* Embedded map */}
+            <div className="rounded overflow-hidden border border-salsa-dark/10 mt-2">
+              <iframe
+                title="Salsaflow Oslo location"
+                src="https://maps.google.com/maps?q=Ebbells+gate+1,+Oslo,+Norway&output=embed&z=15"
+                width="100%"
+                height="220"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </div>
           </motion.div>
 
           {/* Form */}

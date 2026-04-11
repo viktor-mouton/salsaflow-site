@@ -95,7 +95,7 @@ export default function Timetable() {
 
           {/* Dancer photo – takes 1/3, full height */}
           <motion.div
-            className="hidden lg:block relative rounded overflow-hidden min-h-[500px]"
+            className="relative rounded overflow-hidden lg:min-h-[500px]"
             initial={{ opacity: 0, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -104,7 +104,7 @@ export default function Timetable() {
             <img
               src={DANCER_IMG}
               alt="Salsa dancer at Salsaflow Oslo"
-              className="absolute inset-0 w-full h-full object-cover object-top"
+              className="w-full h-auto lg:absolute lg:inset-0 lg:h-full lg:object-cover lg:object-top"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-salsa-charcoal/30 to-transparent" />
           </motion.div>

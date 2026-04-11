@@ -75,7 +75,7 @@ const no = {
   timetable: {
     tag: 'Timeplan',
     title: 'Timeplan & priser',
-    note: 'Neste åpne uke: 17.–18. mars · 6-ukers kurs starter fra den 24.',
+    note: 'Neste åpen uke: 17.–18. mars · 6-ukers kurs starter fra den 24.',
     tuesday: {
       title: 'Tirsdager',
       venue: 'Ebbells gate 1 – Løkken',
@@ -128,7 +128,6 @@ const no = {
     address_label: 'Studio',
     phone_label: 'Telefon',
     email_label: 'E-post',
-    maps_label: '↗ Åpne i Google Maps',
     address: 'Ebbells gate 1, Oslo',
     phone: '+47 40 88 28 18',
     email: 'daniel@salsaflow.no',

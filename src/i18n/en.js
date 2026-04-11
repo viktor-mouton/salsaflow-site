@@ -128,7 +128,6 @@ const en = {
     address_label: 'Studio',
     phone_label: 'Phone',
     email_label: 'Email',
-    maps_label: '↗ View on Google Maps',
     address: 'Ebbells gate 1, Oslo',
     phone: '+47 40 88 28 18',
     email: 'daniel@salsaflow.no',
