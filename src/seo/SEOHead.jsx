@@ -51,6 +51,13 @@ const structuredData = {
         jobTitle: 'Dance Instructor & Founder',
         knowsAbout: ['Salsa', 'Bachata', 'Brazilian Zouk', 'Contact Improvisation'],
       },
+      aggregateRating: {
+        '@type': 'AggregateRating',
+        ratingValue: '5.0',
+        reviewCount: '3',
+        bestRating: '5',
+        worstRating: '1',
+      },
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
         name: 'Dance Classes',

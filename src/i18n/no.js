@@ -109,9 +109,6 @@ const no = {
   testimonials: {
     tag: 'Hva andre sier',
     title: 'Anmeldelser',
-    quote: 'Jeg var definitivt redd for å se dårlig ut da jeg begynte å danse salsa. Men det spiller ingen rolle her, fordi fokus alltid har vært på å lære og ha det bra hos Salsaflow. De er utrolig tålmodige og stemningen generelt er veldig hyggelig og inkluderende!',
-    author: 'Teddy',
-    role: 'Student',
     cta: 'Bli med oss og se hvilken moro du kan ha med kroppen din — gjør nye venner og finn en ny hobby i pardans.',
     audience: {
       title: 'For alle',

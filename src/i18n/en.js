@@ -109,9 +109,6 @@ const en = {
   testimonials: {
     tag: 'Testimonials',
     title: 'What People Say',
-    quote: 'I was definitely scared of looking bad when I started dancing salsa. But it does not matter here, because the focus has always been on learning and feeling good at Salsaflow. They are super patient and the vibe in general is really cozy and inclusive!',
-    author: 'Teddy',
-    role: 'Student',
     cta: 'Join us and see what fun can be had — make friends and find a new hobby in couples dancing.',
     audience: {
       title: 'For Everyone',
