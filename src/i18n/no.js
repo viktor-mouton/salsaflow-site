@@ -9,7 +9,7 @@ const no = {
     contact: 'Kontakt',
   },
   hero: {
-    title: 'SALSAFLOW OSLO',
+    title: 'Salsakurs i Oslo',
     subtitle: 'Salsakurs i hjertet av Oslo – for alle nivåer!',
     cta_primary: 'Se timeplan',
     cta_secondary: 'Kontakt oss',
@@ -24,6 +24,7 @@ const no = {
     tag: 'Møt læreren din',
     title: 'Daniel Pizarro',
     subtitle: 'Hovedinstruktør og grunnlegger',
+    badge: '15+ år med dans',
     bio1: 'Daniel Pizarro har danset i over 15 år. Med en musikalsk bakgrunn oppdaget han dans som en fantastisk måte å holde seg i form og uttrykke seg selv på. Etter noen år med dans tok han en bachelorgrad i Dans (jazz) og Danspedagogikk.',
     bio2: 'Han har undervist i salsa og andre danser som bachata og brasiliansk zouk i over 10 år. Daniel spesialiserer seg i tilkoblingsarbeid og er alltid å finne på Oslos sosiale dansegulv.',
     bio3: 'Hans undervisningsstil er kjent for tydelige instruksjoner og evnen til å bryte ned vanskelige bevegelser til lett forståelige konsepter.',

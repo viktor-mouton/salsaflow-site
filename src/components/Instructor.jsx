@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { useLang } from '../context/LanguageContext'
 
-const DANIEL_PHOTO = '/298A8691-scaled.jpg'
+const DANIEL_PHOTO = '/daniel-pizarro-instructor.jpg'
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -40,7 +40,7 @@ export default function Instructor() {
             </div>
             {/* Floating badge */}
             <div className="absolute -bottom-4 -right-4 bg-salsa-red text-white px-4 py-3 rounded shadow-xl text-sm font-semibold">
-              15+ years dancing
+              {ins.badge}
             </div>
           </motion.div>
 

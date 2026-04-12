@@ -1,6 +1,6 @@
 import { useLang } from '../context/LanguageContext'
 
-const LOGO = '/Salsalogo-410x410.png'
+const LOGO = '/salsaflow-oslo-logo.png'
 
 export default function Footer() {
   const { t } = useLang()

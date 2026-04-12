@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { useLang } from '../context/LanguageContext'
 
-const LOGO = '/Salsalogo-410x410.png'
+const LOGO = '/salsaflow-oslo-logo.png'
 
 export default function Navbar() {
   const { t, lang, toggleLang } = useLang()

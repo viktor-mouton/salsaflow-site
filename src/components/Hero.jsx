@@ -1,8 +1,8 @@
 import { motion } from 'framer-motion'
 import { useLang } from '../context/LanguageContext'
 
-const HERO_IMG = '/9b45f58e-784b-4722-8410-51371838b5fc.jpg'
-const LOGO = '/Salsalogo-410x410.png'
+const HERO_IMG = '/salsaflow-salsa-class.jpg'
+const LOGO = '/salsaflow-oslo-logo.png'
 
 export default function Hero() {
   const { t } = useLang()
@@ -30,7 +30,7 @@ export default function Hero() {
         {/* Left: Logo + subtitle + CTAs */}
         <div className="flex flex-col justify-center">
           <h1 className="font-serif text-5xl md:text-7xl font-bold text-white leading-tight mb-4 drop-shadow-lg">
-            Salsaflow <span className="block md:inline">Oslo</span>
+            {h.title}
           </h1>
           <motion.img
             src={LOGO}

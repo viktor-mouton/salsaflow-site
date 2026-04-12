@@ -1,4 +1,3 @@
-import { HelmetProvider } from 'react-helmet-async'
 import { LanguageProvider } from './context/LanguageContext'
 import SEOHead from './seo/SEOHead'
 import Navbar from './components/Navbar'
@@ -13,21 +12,19 @@ import Footer from './components/Footer'
 
 export default function App() {
   return (
-    <HelmetProvider>
-      <LanguageProvider>
-        <SEOHead />
-        <Navbar />
-        <main>
-          <Hero />
-          <About />
-          <Instructor />
-          <Services />
-          <Timetable />
-          <Testimonials />
-          <Contact />
-        </main>
-        <Footer />
-      </LanguageProvider>
-    </HelmetProvider>
+    <LanguageProvider>
+      <SEOHead />
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Instructor />
+        <Services />
+        <Timetable />
+        <Testimonials />
+        <Contact />
+      </main>
+      <Footer />
+    </LanguageProvider>
   )
 }

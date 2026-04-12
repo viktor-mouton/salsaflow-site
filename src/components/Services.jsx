@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { useLang } from '../context/LanguageContext'
 
-const BG = '/298A8725-scaled.jpg'
+const BG = '/salsaflow-oslo-services.jpg'
 
 const ICONS = {
   group: (

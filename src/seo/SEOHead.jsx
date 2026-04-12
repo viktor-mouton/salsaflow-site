@@ -2,7 +2,7 @@ import { Helmet } from 'react-helmet-async'
 import { useLang } from '../context/LanguageContext'
 
 const BASE_URL = 'https://salsaflow.no'
-const LOGO = `${BASE_URL}/Salsalogo-339x339.png`
+const LOGO = `${BASE_URL}/salsaflow-oslo-logo-339.png`
 
 const structuredData = {
   '@context': 'https://schema.org',
@@ -14,7 +14,7 @@ const structuredData = {
       description: 'Salsa classes in Oslo for all levels — group, private and custom courses.',
       url: `${BASE_URL}/`,
       logo: LOGO,
-      image: `${BASE_URL}/9b45f58e-784b-4722-8410-51371838b5fc.jpg`,
+      image: `${BASE_URL}/salsaflow-salsa-class.jpg`,
       telephone: '+4740882818',
       email: 'daniel@salsaflow.no',
       slogan: 'Dance, connection and community',
@@ -85,24 +85,25 @@ export default function SEOHead() {
       <link rel="canonical" href={`${BASE_URL}/`} />
 
       {/* hreflang */}
-      <link rel="alternate" hreflang="en" href={`${BASE_URL}/`} />
-      <link rel="alternate" hreflang="nb" href={`${BASE_URL}/`} />
-      <link rel="alternate" hreflang="x-default" href={`${BASE_URL}/`} />
+      <link rel="alternate" hrefLang="en" href={`${BASE_URL}/`} />
+      <link rel="alternate" hrefLang="nb" href={`${BASE_URL}/`} />
+      <link rel="alternate" hrefLang="x-default" href={`${BASE_URL}/`} />
 
       {/* Open Graph */}
       <meta property="og:type" content="website" />
       <meta property="og:url" content={`${BASE_URL}/`} />
       <meta property="og:title" content={seo.title} />
       <meta property="og:description" content={seo.description} />
-      <meta property="og:image" content={`${BASE_URL}/9b45f58e-784b-4722-8410-51371838b5fc.jpg`} />
+      <meta property="og:image" content={`${BASE_URL}/salsaflow-salsa-class.jpg`} />
       <meta property="og:locale" content={lang === 'no' ? 'nb_NO' : 'en_US'} />
+      <meta property="og:locale:alternate" content={lang === 'no' ? 'en_US' : 'nb_NO'} />
       <meta property="og:site_name" content="Salsaflow Oslo" />
 
       {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={seo.title} />
       <meta name="twitter:description" content={seo.description} />
-      <meta name="twitter:image" content={`${BASE_URL}/9b45f58e-784b-4722-8410-51371838b5fc.jpg`} />
+      <meta name="twitter:image" content={`${BASE_URL}/salsaflow-salsa-class.jpg`} />
 
       {/* Structured data */}
       <script type="application/ld+json">

@@ -9,7 +9,7 @@ const en = {
     contact: 'Contact',
   },
   hero: {
-    title: 'SALSAFLOW OSLO',
+    title: 'Salsa Classes in Oslo',
     subtitle: 'Salsa classes in the heart of Oslo for all levels!',
     cta_primary: 'See Timetable',
     cta_secondary: 'Contact Us',
@@ -24,6 +24,7 @@ const en = {
     tag: 'Meet Your Teacher',
     title: 'Daniel Pizarro',
     subtitle: 'Head Instructor & Founder',
+    badge: '15+ years dancing',
     bio1: 'Daniel Pizarro has been dancing for over 15 years. Coming from a musical background he discovered dance as an amazing way to stay in shape and express himself. After dancing for some years he ended up pursuing a bachelor\'s degree in Dance (jazz) and Dance Pedagogy.',
     bio2: 'He has been teaching Salsa and other dances like Bachata and Brazilian Zouk for over 10 years. Daniel specialises in connection work and is always playing on the social dance floors of Oslo.',
     bio3: 'His teaching style is well known for clear instructions and his ability for breaking down difficult movements into easy-to-understand concepts.',
@@ -145,7 +146,7 @@ const en = {
   },
   seo: {
     title: 'Salsaflow Oslo – Salsa Classes in Oslo for All Levels',
-    description: 'Learn salsa in Oslo with certified instructor Daniel Pizarro. Group classes, private lessons and custom courses for all levels. Located in the heart of Oslo.',
+    description: 'Learn salsa in Oslo with certified instructor Daniel Pizarro. Group classes, private lessons and custom courses for all levels. From 1 000 NOK.',
     keywords: 'salsa oslo, salsa classes oslo, learn salsa oslo, latin dance oslo, bachata oslo, salsaflow',
   },
 }

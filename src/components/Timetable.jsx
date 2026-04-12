@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { useLang } from '../context/LanguageContext'
 
-const DANCER_IMG = '/298A8751-scaled.jpg'
+const DANCER_IMG = '/salsaflow-oslo-timetable.jpg'
 
 const fadeUp = {
   hidden: { opacity: 0, y: 25 },
