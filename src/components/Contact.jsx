@@ -1,5 +1,5 @@
-import { useState } from 'react'
 import { motion } from 'framer-motion'
+import { useForm, ValidationError } from '@formspree/react'
 import { useLang } from '../context/LanguageContext'
 
 const fadeUp = {
@@ -10,13 +10,7 @@ const fadeUp = {
 export default function Contact() {
   const { t } = useLang()
   const c = t.contact
-  const [sent, setSent] = useState(false)
-
-  function handleSubmit(e) {
-    e.preventDefault()
-    // In production this would POST to a form service (e.g. Formspree/Netlify Forms)
-    setSent(true)
-  }
+  const [state, handleSubmit] = useForm("xrerglkd")
 
   return (
     <section id="contact" className="bg-salsa-cream section-pad">
@@ -105,7 +99,7 @@ export default function Contact() {
             viewport={{ once: true }}
             variants={fadeUp}
           >
-            {sent ? (
+            {state.succeeded ? (
               <div className="bg-salsa-red/10 border border-salsa-red/30 rounded p-8 text-center">
                 <div className="text-4xl mb-3">✓</div>
                 <p className="font-semibold text-salsa-red text-lg">Message sent!</p>
@@ -119,11 +113,13 @@ export default function Contact() {
                   </label>
                   <input
                     id="contact-name"
+                    name="name"
                     type="text"
                     required
                     className="w-full border border-salsa-dark/20 rounded px-4 py-3 text-sm bg-white focus:outline-none focus:border-salsa-red focus:ring-1 focus:ring-salsa-red transition"
                     placeholder={c.form.name}
                   />
+                  <ValidationError prefix="Name" field="name" errors={state.errors} className="text-xs text-salsa-red mt-1" />
                 </div>
                 <div>
                   <label htmlFor="contact-email" className="block text-sm font-medium text-salsa-dark mb-1">
@@ -131,11 +127,13 @@ export default function Contact() {
                   </label>
                   <input
                     id="contact-email"
+                    name="email"
                     type="email"
                     required
                     className="w-full border border-salsa-dark/20 rounded px-4 py-3 text-sm bg-white focus:outline-none focus:border-salsa-red focus:ring-1 focus:ring-salsa-red transition"
                     placeholder={c.form.email}
                   />
+                  <ValidationError prefix="Email" field="email" errors={state.errors} className="text-xs text-salsa-red mt-1" />
                 </div>
                 <div>
                   <label htmlFor="contact-message" className="block text-sm font-medium text-salsa-dark mb-1">
@@ -143,15 +141,18 @@ export default function Contact() {
                   </label>
                   <textarea
                     id="contact-message"
+                    name="message"
                     rows={5}
                     required
                     className="w-full border border-salsa-dark/20 rounded px-4 py-3 text-sm bg-white focus:outline-none focus:border-salsa-red focus:ring-1 focus:ring-salsa-red transition resize-none"
                     placeholder={c.form.message}
                   />
+                  <ValidationError prefix="Message" field="message" errors={state.errors} className="text-xs text-salsa-red mt-1" />
                 </div>
                 <button
                   type="submit"
-                  className="w-full bg-salsa-red hover:bg-salsa-red-dark text-white font-semibold py-4 rounded tracking-wide transition-all duration-200 hover:shadow-lg hover:shadow-salsa-red/30"
+                  disabled={state.submitting}
+                  className="w-full bg-salsa-red hover:bg-salsa-red-dark text-white font-semibold py-4 rounded tracking-wide transition-all duration-200 hover:shadow-lg hover:shadow-salsa-red/30 disabled:opacity-60 disabled:cursor-not-allowed"
                 >
                   {c.form.submit}
                 </button>
